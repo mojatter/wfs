@@ -6,7 +6,7 @@
 Package wfs provides writable [io/fs](https://pkg.go.dev/io/fs).FS interfaces.
 
 ```go
-// WriterFile is a file that provides an implementation fs.File and io.Writer.
+// WriterFile is a file that provides an implementation of fs.File and io.Writer.
 type WriterFile interface {
 	fs.File
 	io.Writer
@@ -120,9 +120,9 @@ docs:
 | `Sync` | Flushes to disk | No-op; does not publish the buffered bytes |
 | `Rename` of a directory | Supported | Returns a `*fs.PathError` |
 
-This is one of the solutions to an [issue](https://github.com/golang/go/issues/45757) of github.com/golango/go.
+This is one of the solutions to an [issue](https://github.com/golang/go/issues/45757) of github.com/golang/go.
 
-The following packages are an implementation of wfs.
+The following packages are implementations of wfs.
 
 - [osfs](https://pkg.go.dev/github.com/mojatter/wfs/osfs)
 - [memfs](https://pkg.go.dev/github.com/mojatter/wfs/memfs)
