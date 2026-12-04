@@ -11,7 +11,7 @@ var (
 	ErrNotImplemented = errors.New("not implemented")
 )
 
-// WriterFile is a file that provides an implementation fs.File and io.Writer.
+// WriterFile is a file that provides an implementation of fs.File and io.Writer.
 type WriterFile interface {
 	fs.File
 	io.Writer
